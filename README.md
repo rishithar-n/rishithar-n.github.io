@@ -1,4 +1,4 @@
-# Rishitha Reddy Naini
+# Rishitha Naini
 
 Sanitized public portfolio for Senior AI Engineering work across evaluated RAG,
 agentic systems, and evidence-first document intelligence.
